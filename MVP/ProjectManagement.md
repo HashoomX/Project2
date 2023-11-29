@@ -49,10 +49,8 @@ chart that we can inducate our work flow and create more scrums meeting.
 Future sprints will be more organize with commitment from each mamber, keeping our communication clear, create extra scrums meeting and checking our burndown charts weekly to make sure we are on track.
  
 
-Product Backlog
-Include here a screenshot of your current product backlog.
+**Product Backlog**
+![](Khalid/Backlog-29-11-2023.png)
 
 Summary
 If your team has anything else they want to demonstrate, e.g. advanced project management tools, reporting graphs with suitable explanation and interpretation, advanced use of Jira (e.g. issue links, epics, versions), or continuous integration tools, then include a summary here.
-
-point estimated
