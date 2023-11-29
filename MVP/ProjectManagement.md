@@ -98,5 +98,5 @@ If your team has anything else they want to demonstrate, e.g. advanced project m
 ---
 
 **_Parts Done By:_**
-_Pristine Garrido - Project management discussion, Scrum Meetings, Communication & Issues // Khalid Alhammadi - Sprint Burndown Charts, Burndown-Charts Discussion, Product Backlog, Summary_
+_**Pristine Garrido** - Project management discussion, Scrum Meetings, Communication & Issues // **Khalid Alhammadi** - Sprint Burndown Charts, Burndown-Charts Discussion, Product Backlog, Summary_
 
