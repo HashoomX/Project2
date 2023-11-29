@@ -1,17 +1,24 @@
 Requirements
 
-1.	Research for IC2
+[1.	Research for IC2](https://cseejira.essex.ac.uk/browse/D201039-4?jql=issuetype%20%3D%20Story)
+
+non-functional requirement
+
 Story Description:
+
 Research and write a one-page description of I2C (all members)
 
 Story Summary:
 
 As a team member, I want to understand more about our IC2, so that it can help our team to finish our product.
+
 This story wasn’t assigned to anyone because each member has to do a one-page research for it. Every member has uploaded their one page research on jira.
 
 ![](Fergus/Screenshot_20231127_101224.png)
 
-2.	Week 4 challenge 1 – driving the car 
+[2. Week 4 challenge 1 – driving the car ](https://cseejira.essex.ac.uk/browse/D201039-19?jql=issuetype%20%3D%20Story)
+
+functional requirement
 
 Story Description:
 
@@ -20,8 +27,23 @@ Inspect the code in (TraxxasMbedPicoServoTest.zip), controls the car using the P
 Story Summary:
 
 As a team member, I want to know how to drive the car, so that we can manage to make our product to delivery food to each table.
+
 This story wasn’t assigned to anyone, we manage to use Arduino to drive the car ,together during the lab on week 4.
 
 ![](Fergus/car.png)
 
 ![](Fergus/Screenshot_2023-10-24_104012-1.png) 
+
+[3.	Run Arduino IDE and install ‘Arduino-Pico’ core library](https://cseejira.essex.ac.uk/browse/D201039-8?jql=issuetype%20%3D%20Story)
+
+non-functional requirements
+
+Story Description:
+
+Download Arduino IDE from the sources provide in moodle, install pico library and run it.  
+
+Story Summary:
+
+As a developer, I need to know how to use Audrino to input our program to pico, so that we can control our product.
+
+
