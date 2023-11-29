@@ -32,6 +32,10 @@ Fortunately, our communication style is not just about talking but also about li
 
 **Sprint Burndown Charts**
 
+week 2 chart:
+
+![](Khalid/burndown-week2.png "week 2")
+---
 week 3 chart:
 
 ![](Khalid/burndown-week3.png "(week 3)")
@@ -39,6 +43,10 @@ week 3 chart:
 week 4 chart:
 
 ![](Khalid/burndown-week4.png "(week 4)")
+---
+week 5 chart:
+
+![](Khalid/burndown-week5.png "(week 5)")
 ---
 week 6 chart:
 
