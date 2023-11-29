@@ -9,7 +9,7 @@ Trig on sensor was connected to pin 10 on the board
 Echo was connected to pin 9 on the board.
 
 ![BreadBoard circuit!](https://cseegit.essex.ac.uk/23-24-ce201-col/23-24_CE201-col_team-19/-/blob/master/Rakshitha%20/Sprint%202:%20Week%205/Challenge2_week5.png?ref_type=heads)
-
+![](Rakshitha /Sprint 2: Week 5/challenge2_week5_car.png)
 ![](Khalid/burndown-week2.png "week 2")
 
 
