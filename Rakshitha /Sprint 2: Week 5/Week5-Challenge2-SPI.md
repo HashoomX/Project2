@@ -8,7 +8,7 @@ VDD - pin 36 (3V3 out)
 Trig on sensor was connected to pin 10 on the board 
 Echo was connected to pin 9 on the board.
 
-![BreadBoard circuit!](Rakshitha /Sprint 2: Week 5/Challenge2_week5.png)
+![BreadBoard circuit!](https://cseegit.essex.ac.uk/23-24-ce201-col/23-24_CE201-col_team-19/-/blob/master/Rakshitha%20/Sprint%202:%20Week%205/Challenge2_week5.png?ref_type=heads)
 
 These were the inital connections. The code below is the MBed code found through this [link](https://os.mbed.com/users/ejteb/code/HC_SR04_Ultrasonic_Library/)
 `code`
