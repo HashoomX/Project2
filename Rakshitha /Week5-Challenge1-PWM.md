@@ -11,3 +11,5 @@ When a voltage of more than 1.5 V is provided the LED turns on, and on changing 
 We tried once again with the code from the [link](https://projects.raspberrypi.org/en/projects/getting-started-with-the-pico/7) that was given to us, but it did not work as expected. But a fair picture and idea of PWM is taken in.
 
 **Understanding**: Due to the analogue behaviour of the PWM to digital devices, here the LED allows us to increase and decrease the brightness, other than just turning ON or OFF the LED. This feature of PWM helps in controlling the communications in most of the other applications. Using this knowledge we can also use this property of PWM in sonar sensors to control the speed of the car during any time of movement based on necessities. It can also be used to control the direction of the servo motor that is used in the car to make some sharp / blunt turns on its path of travel.  
+
+![LED Glowing](Challeng1-week5.jpeg)
