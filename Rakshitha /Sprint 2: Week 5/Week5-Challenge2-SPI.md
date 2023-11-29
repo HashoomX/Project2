@@ -9,11 +9,6 @@ VDD - pin 36 (3V3 out)
 Trig on sensor was connected to pin 10 on the board 
 Echo was connected to pin 9 on the board.
 
-![BreadBoard circuit!](https://cseegit.essex.ac.uk/23-24-ce201-col/23-24_CE201-col_team-19/-/blob/master/Rakshitha%20/Sprint%202:%20Week%205/Challenge2_week5.png?ref_type=heads)
-
-![test](https://cseegit.essex.ac.uk/23-24-ce201-col/23-24_CE201-col_team-19/-/blob/master/Rakshitha%20/Sprint%202:%20Week%205/Screenshot_2023-11-29_at_8.51.52_PM.png)
-
-
 These were the inital connections. The code below is the MBed code found through this [link](https://os.mbed.com/users/ejteb/code/HC_SR04_Ultrasonic_Library/)
 `code`
 #include "Arduino.h"
@@ -291,4 +286,4 @@ void updateDistance(int distance) {
 }
 
 This code is error free and complies easilt, but as we ran out of time, we could not test it on the car by uploading the code.
-
+![image](Rakshitha/Screenshot_2023-11-29_at_8.51.52_PM.png)
