@@ -291,4 +291,4 @@ void updateDistance(int distance) {
 
 This code is error free and complies easilt, but as we ran out of time, we could not test it on the car by uploading the code.
 
-
+![image](Rakshitha/Screenshot_2023-11-29_at_8.51.52_PM.png)
