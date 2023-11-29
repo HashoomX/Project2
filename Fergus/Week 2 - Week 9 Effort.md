@@ -68,6 +68,24 @@ Week 7
 
 Challenge 1 - Review individual work undertaken since week 5
 
+Done
 
+Challenge 2 - Moving Forward
 
+Uploaded all the documentation on gitlab and jira. Planned what we going to do in the next two week with my team.
 
+Challenge 3 - Team Challenges
+
+Continued planning and writing the team ideas about how the various elements will come together in the MVP.
+
+Challenge 4 – Generating a parts list
+
+Discussed with my team, what component we need to add on the part list.
+
+Week 8
+
+Working on the MVP.
+
+Week 9
+
+Working on the MVP.
