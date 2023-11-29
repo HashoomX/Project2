@@ -10,7 +10,10 @@ Echo was connected to pin 9 on the board.
 
 These were the inital connections. The first code is the MBed code found through this [link](https://os.mbed.com/users/ejteb/code/HC_SR04_Ultrasonic_Library/)
 ![](Rakshitha/Challenge2_week5.png)
-CODE: [link]()
+CODE: [code1](Rakshitha /Sprint 2: Week 5/code-spy.ino)
+This was a little bit modified from the webiste code to compile to our requirements.
 
+The second code was changed accordingly to be compatible with the PICO board code that could be run directly on the car, as suggested by the professor. The code after many connections, works and compliles perfectly, but due to time constraints we could not upload and test the code on the car.
+CODE 2: [code2]()
 
 ![image](Rakshitha/Screenshot_2023-11-29_at_8.51.52_PM.png)
