@@ -44,9 +44,9 @@ Fortunately, our communication style is not just about talking but also about li
 Burndown charts indicate how much tasked has been created and remains to be done, until the tasks is completed, the y-axis inducate how many tasks has been issued as for the x-axis inducate the dates.
 
 improving our team velocity we need to have accurate estimation time for each task, keep updating jira after every task to get a clear
-chart that we can inducate our work flow and make scrum meeting.
+chart that we can inducate our work flow and create more scrums meeting.
 
-Future sprints will be more organize with commitment from each mamber, keeping our communication clear, creating a scrums meeting and checking our burndown charts weekly to make sure we are in tracks.
+Future sprints will be more organize with commitment from each mamber, keeping our communication clear, create extra scrums meeting and checking our burndown charts weekly to make sure we are on track.
  
 
 Product Backlog
