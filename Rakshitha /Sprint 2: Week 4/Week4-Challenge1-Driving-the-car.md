@@ -42,3 +42,28 @@ void loop() {
   steer.write(val);
   delay(15); 
 }
+
+## explaination of code
+- Libraries Used:
+The code includes the Servo library for controlling servo motors.
+Servo Objects:
+Two Servo objects are declared: esc for controlling the electronic speed controller (ESC) and steer for controlling the steering servo.
+- Analog Input:
+An analog pin (pin 28) is defined for reading input from a potentiometer, and a variable val is declared to store the analog reading.
+- Setup Function:
+The setup function:
+Sets pin 26 as an output and sets its digital state to HIGH.
+Attaches the esc and steer servos to their respective pins (22 and 21).
+Sets the initial position of both servos to 90 degrees.
+Delays for 5 seconds (5000 milliseconds) with both servos at the mid-point.
+Sets pin 26 to LOW.
+- Loop Function:
+The loop function continuously:
+Reads the analog value from the potentiometer.
+Maps the analog value from the range 0 to 1023 to the range 0 to 180.
+Sets the position of both the esc and steer servos based on the mapped value.
+Introduces a small delay of 15 milliseconds between servo updates.
+- Functionality:
+The code allows the user to control the motor (ESC) and steering of a remote-controlled vehicle using an onboard potentiometer.
+During startup, both servos are set to the mid-point for 5 seconds, indicated by an LED on pin 26.
+
