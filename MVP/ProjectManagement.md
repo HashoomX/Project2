@@ -1,5 +1,4 @@
 <h1>Project Management Log**</h1>
----
 <h2>Project management discussion</h2>
 The collaborative journey of the creation of our project has been nothing short of remarkable on demonstrating the team’s adaptability and commitment to delivering a successful end product. Initially, we conceptualised a rover design to capture unknown moving objects in the inspiration of producing a rover for scientific purposes that captures unidentified objects/creatures. This idea immediately shifted the team’s focus into a home security system capable of identifying intruders, which was also finally settled on “Walter”, the robot that fosters the capabilities of being a waiter for restaurants.
 
@@ -34,40 +33,46 @@ Fortunately, our communication style is not just about talking but also about li
 <h2>Sprint Burndown Charts</h2>
 
 <h6>Week 2 chart:</h6>
-
 ![](Khalid/burndown-week2.png "week 2")
+
 ---
+
 <h6>Week 3 chart:</h6>
-
 ![](Khalid/burndown-week3.png "(week 3)")
+
 ---
+
 <h6>Week 4 chart:</h6>
-
 ![](Khalid/burndown-week4.png "(week 4)")
+
 ---
+
 <h6>Week 5 chart:</h6>
-
 ![](Khalid/burndown-week5.png "(week 5)")
+
 ---
+
 <h6>Week 6 chart:</h6>
-
 ![](Khalid/burndown-week6.png "(week 6")
+
 ---
+
 <h6>Week 7 chart:</h6>
-
 ![](Khalid/burndown-week7.png "(week 7)")
+
 ---
+
 <h6>Week 8 chart:</h6>
-
 ![](Khalid/burndown-week8.png "(week 8)")
----
-<h6>Week 9 chart:</h6>
 
+---
+
+<h6>Week 9 chart:</h6>
 ![](Khalid/burndown-week9.png "week 9")
+
 ---
 
 <h2>Burndown-Charts Discussion:</h2>
-
 Burndown charts indicate how much tasked has been created and remains to be done, until the tasks is completed, the y-axis inducate how many tasks has been issued as for the x-axis inducate the dates.
 
 improving our team velocity we need to have accurate estimation time for each task, keep updating jira after every task to get a clear
