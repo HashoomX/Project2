@@ -33,11 +33,17 @@ Fortunately, our communication style is not just about talking but also about li
 **Sprint Burndown Charts**
 
 ![](Khalid/burndown-week3.png)
+(week 3)
 ![](Khalid/burndown-week4.png)
+(week 4)
 ![](Khalid/burndown-week6.png)
+(week 6)
 ![](Khalid/burndown-week7.png)
+(week 7)
 ![](Khalid/burndown-week8.png)
+(week 8)
 ![](Khalid/burndown-week9.png)
+(week 9)
 
 **Burndown-Charts Discussion:**
 
