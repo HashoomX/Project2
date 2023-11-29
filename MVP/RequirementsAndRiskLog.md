@@ -9,7 +9,7 @@ Story Summary:
 As a team member, I want to understand more about our IC2, so that it can help our team to finish our product.
 This story wasn’t assigned to anyone because each member has to do a one-page research for it. Every member has uploaded their one page research on jira.
 
-[](MVP/Photo/Photo for Week 4 challenge 1 – driving the car/image0.png) Photo
+Photo
 
 2.	Week 4 challenge 1 – driving the car 
 
@@ -21,6 +21,6 @@ Story Summary:
 As a team member, I want to know how to drive the car, so that we can manage to make our product to delivery food to each table.
 This story wasn’t assigned to anyone, we manage to use Arduino to drive the car ,together during the lab on week 4.
 
-[](url) Photo
+![](Fergus/car.png)
 
-[](url) Photo
+![](Fergus/Screenshot_2023-10-24_104012-1.png) 
