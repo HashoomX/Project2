@@ -1,5 +1,5 @@
 <h1>Project Management Log**</h1>
-
+---
 <h2>Project management discussion</h2>
 The collaborative journey of the creation of our project has been nothing short of remarkable on demonstrating the team’s adaptability and commitment to delivering a successful end product. Initially, we conceptualised a rover design to capture unknown moving objects in the inspiration of producing a rover for scientific purposes that captures unidentified objects/creatures. This idea immediately shifted the team’s focus into a home security system capable of identifying intruders, which was also finally settled on “Walter”, the robot that fosters the capabilities of being a waiter for restaurants.
 
@@ -29,6 +29,7 @@ Communication has been vital to our project’s success. WhatsApp being one of t
 However, while communication has been a strong point, like any project, weve encountered a few challenges that we are working on. One issue, for example, is that sometimes it takes a bit longer for the team to reach decisions with all the ideas floating around. Finding consensus can be a grad-ual process. Another aspect is the abundance of ideas within the team. While having many ideas is a positive sign of creativity, it can occasionally lead to a challenge in prioritization. The surplus of ideas requires us to be more selective and focus on the most impactful one, ensuring that our ef-forts are concentrated on the aspects that will contribute most significantly to the project.
 Fortunately, our communication style is not just about talking but also about listening. Everyone in the team contributes ideas and opinions, making our discussions rich and diverse. This inclusive approach ensures that all perspectives are considered, leading to well-rounded decisions.
 
+---
 
 <h2>Sprint Burndown Charts</h2>
 
