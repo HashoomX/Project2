@@ -1,0 +1,1 @@
+Refreshed my knowledge on transistors, diodes and LEDs from the given links on Moodle. Additionally, I have revised topics on semiconductors, and in particular npn diodes, there applications and working which is essential to work on this project.
