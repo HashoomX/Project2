@@ -14,6 +14,6 @@ CODE: [code1](https://cseegit.essex.ac.uk/23-24-ce201-col/23-24_CE201-col_team-1
 This was a little bit modified from the webiste code to compile to our requirements.
 
 The second code was changed accordingly to be compatible with the PICO board code that could be run directly on the car, as suggested by the professor. The code after many connections, works and compliles perfectly, but due to time constraints we could not upload and test the code on the car.
-CODE 2: [code2]()
+CODE 2: [code2](https://cseegit.essex.ac.uk/23-24-ce201-col/23-24_CE201-col_team-19/-/blob/master/Rakshitha%20/Sprint%202:%20Week%205/code2-spi.ino)
 
 ![image](Rakshitha/Screenshot_2023-11-29_at_8.51.52_PM.png)
