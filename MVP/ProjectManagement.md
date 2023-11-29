@@ -95,6 +95,9 @@ Future sprints will be more organize with commitment from each mamber, keeping o
 <h2>Summary</h2>
 If your team has anything else they want to demonstrate, e.g. advanced project management tools, reporting graphs with suitable explanation and interpretation, advanced use of Jira (e.g. issue links, epics, versions), or continuous integration tools, then include a summary here.
 
-_Parts Done By:_
-Pristine Garrido - Project management discussion, Scrum Meetings, Communication & Issues
-Khalid Alhammadi - Sprint Burndown Charts, Burndown-Charts Discussion, Product Backlog, Summary
+---
+
+**_Parts Done By:_**
+_Pristine Garrido - Project management discussion, Scrum Meetings, Communication & Issues
+Khalid Alhammadi - Sprint Burndown Charts, Burndown-Charts Discussion, Product Backlog, Summary_
+
