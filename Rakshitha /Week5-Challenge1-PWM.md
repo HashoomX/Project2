@@ -12,4 +12,3 @@ We tried once again with the code from the [link](https://projects.raspberrypi.o
 
 **Understanding**: Due to the analogue behaviour of the PWM to digital devices, here the LED allows us to increase and decrease the brightness, other than just turning ON or OFF the LED. This feature of PWM helps in controlling the communications in most of the other applications. Using this knowledge we can also use this property of PWM in sonar sensors to control the speed of the car during any time of movement based on necessities. It can also be used to control the direction of the servo motor that is used in the car to make some sharp / blunt turns on its path of travel.  
 
-![LED Working](file:///Users/nagashreear/Desktop/Challeng1-week5.jpg)
