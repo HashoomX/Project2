@@ -8,3 +8,5 @@ Some of the links provided on Moodle are:
 [Raspberry PI Pico Documentation](https://www.raspberrypi.com/documentation/microcontrollers/raspberry-pi-pico.html)
 [Arduino Pico Libraries](https://arduino-pico.readthedocs.io/en/latest/)
 
+### Go through the Raspberry Pi Pico H documentation and the Lab Quick Guide 
+The resources helped me focus on topics about running the basic PICO code onto the board. The Lab Guide has ben provided with pinout pdfs which is highly essential in understanding and working on the project, especially while making connections on the board.
