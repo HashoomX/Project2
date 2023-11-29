@@ -44,5 +44,30 @@ Challenge 2 - Serial Peripheral Interface (SPI)
 
 We finish connecting the circuit on the car with the sensor on the breadboard, vcc to 5V, gnd to ground pin, trigger to GP1 and echo to GP2. Still working on the code on audrino, we fix most of the error for the code but something went wrong when we trying to upload the code on arduino.
 
+Challenge 3 - Inter Integrated Circuit (I2C)
+
+Not finsih yet, still working on it.
+
+Week 6
+
+Challenge 1 - Pulse Width Modulation (PWM)
+
+We calculated the resistor we need to limit the current through the LED to less than 20mA. After we connected everything and power it, the led didnt light up.
+
+Challenge 2 - Serial Peripheral Interface (SPI)
+
+Still working on it.
+
+Challenge 3 – Inter Integrated Circuit (I2C)
+
+Still working on it.
+
+Sprint 3:
+
+Week 7
+
+Challenge 1 - Review individual work undertaken since week 5
+
+
 
 
