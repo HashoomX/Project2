@@ -1,0 +1,2 @@
+### Run Arduino IDE and install ‘Arduino-Pico’ core library
+A basic built-in example was taken and was complied and uploaded to the Arduino board in the lab. This is the basic example of Reading the analogue read serial, which displays the state of the potentiometer on the screen. This code was uploaded, but no photo evidence was captured, and thus, only a screenshot of the code was taken to show that the code was successfully verified.
