@@ -115,6 +115,7 @@ void Ultrasonic::checkDistance(void) {
 But this code can be be uploaded only using an MBed Compiler and cannot be compiled on Arduino IDE.
 Thus, the code was changed to support the compilation through Arduino and as suggested by the supervisor, we tried to directly try the converted code on the PICO board on the car, as it is much feasible and efficient.
 The below is the changed and complied code.
+![breadboard and sonar sensor](https://cseegit.essex.ac.uk/23-24-ce201-col/23-24_CE201-col_team-19/-/blob/master/Rakshitha%20/Sprint%202:%20Week%205/Challenge2_week5.png)
 
 `code`
 #include "Arduino.h"
@@ -285,4 +286,4 @@ void updateDistance(int distance) {
 
 This code is error free and complies easilt, but as we ran out of time, we could not test it on the car by uploading the code.
 
-![image](Rakshitha /Sprint 2: Week 5/challenge2_week5_car_and_sonar_sensor.png)
+
