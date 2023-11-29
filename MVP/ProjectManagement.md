@@ -30,14 +30,7 @@ However, while communication has been a strong point, like any project, weve enc
 Fortunately, our communication style is not just about talking but also about listening. Everyone in the team contributes ideas and opinions, making our discussions rich and diverse. This inclusive approach ensures that all perspectives are considered, leading to well-rounded decisions.
 
 
-
-
-
-
-
 **Sprint Burndown Charts**
-
-Khaled
 
 ![](Khalid/burndown-week3.png)
 ![](Khalid/burndown-week4.png)
@@ -48,14 +41,13 @@ Khaled
 
 **Burndown-Charts Discussion:**
 
-burndown charts indicate,
-how your team might improve their velocity
-estimation ability in future sprints
- 
-Sprint Burndown Charts
-In this section include a screenshot of a sprint-burndown chart for each of your completed sprints.
-For each sprint, include links to the standup meetings (recorded on Jira, hopefully) associated with each sprint.
+Burndown charts indicate how much tasked has been created and remains to be done, until the tasks is completed, the y-axis inducate how many tasks has been issued as for the x-axis inducate the dates.
 
+improving our team velocity we need to have accurate estimation time for each task, keep updating jira after every task to get a clear
+chart that we can inducate our work flow and make scrum meeting.
+
+Future sprints will be more organize with commitment from each mamber, keep communicating clear, create scrum meeting and check our burndown chart weekly to make sure we are in track.
+ 
 
 Product Backlog
 Include here a screenshot of your current product backlog.
