@@ -7,3 +7,4 @@ But the team did catch up on previous week's backlogs, such as Week 5 Challenge 
 #### Challenge 2
 
 We tried to implement the circuitry given to us on Moodle, but we had connected according to the GP pins which resulted in faulty circuit connections and thus failing the code to work. We were instructed to restart the task from the next week, from the GLA.
+![](Rakshitha/Week6Challenge2.jpg)
