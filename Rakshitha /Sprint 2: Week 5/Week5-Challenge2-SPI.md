@@ -8,6 +8,8 @@ VDD - pin 36 (3V3 out)
 Trig on sensor was connected to pin 10 on the board 
 Echo was connected to pin 9 on the board.
 
+![](Rakshitha /Sprint 2: Week 5/Challenge2_week5.png)
+
 These were the inital connections. The code below is the MBed code found through this [link](https://os.mbed.com/users/ejteb/code/HC_SR04_Ultrasonic_Library/)
 `code`
 #include "Arduino.h"
@@ -115,7 +117,7 @@ void Ultrasonic::checkDistance(void) {
 But this code can be be uploaded only using an MBed Compiler and cannot be compiled on Arduino IDE.
 Thus, the code was changed to support the compilation through Arduino and as suggested by the supervisor, we tried to directly try the converted code on the PICO board on the car, as it is much feasible and efficient.
 The below is the changed and complied code.
-![breadboard and sonar sensor](https://cseegit.essex.ac.uk/23-24-ce201-col/23-24_CE201-col_team-19/-/blob/master/Rakshitha%20/Sprint%202:%20Week%205/Challenge2_week5.png)
+
 
 `code`
 #include "Arduino.h"
