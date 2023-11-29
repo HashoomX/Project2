@@ -33,6 +33,7 @@ Fortunately, our communication style is not just about talking but also about li
 <h2>Sprint Burndown Charts</h2>
 
 <h6>Week 2 chart:</h6>
+
 ![](Khalid/burndown-week2.png "week 2")
 
 ---
