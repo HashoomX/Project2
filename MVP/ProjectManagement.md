@@ -46,7 +46,7 @@ Burndown charts indicate how much tasked has been created and remains to be done
 improving our team velocity we need to have accurate estimation time for each task, keep updating jira after every task to get a clear
 chart that we can inducate our work flow and make scrum meeting.
 
-Future sprints will be more organize with commitment from each mamber, keep communicating clear, create scrum meeting and check our burndown chart weekly to make sure we are in track.
+Future sprints will be more organize with commitment from each mamber, keeping our communication clear, creating a scrums meeting and checking our burndown charts weekly to make sure we are in tracks.
  
 
 Product Backlog
