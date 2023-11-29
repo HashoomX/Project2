@@ -285,3 +285,4 @@ void updateDistance(int distance) {
 
 This code is error free and complies easilt, but as we ran out of time, we could not test it on the car by uploading the code.
 
+![image](Rakshitha /Sprint 2: Week 5/challenge2_week5_car_and_sonar_sensor.png)
