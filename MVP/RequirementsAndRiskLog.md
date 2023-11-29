@@ -46,4 +46,8 @@ Story Summary:
 
 As a developer, I need to know how to use Audrino to input our program to pico, so that we can control our product.
 
+This story wasn't assgined to anyone, each team member have to install Audrino on their own device individually.
 
+![](Fergus/codeExample.png.png)
+![](Fergus/example2.png)
+ 
