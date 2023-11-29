@@ -1,6 +1,6 @@
-**Project Management Log **
+**Project Management Log**
 
-**  Project management discussion**
+**    Project management discussion**
 The collaborative journey of the creation of our project has been nothing short of remarkable on demonstrating the team’s adaptability and commitment to delivering a successful end product. Initially, we conceptualised a rover design to capture unknown moving objects in the inspiration of producing a rover for scientific purposes that captures unidentified objects/creatures. This idea immediately shifted the team’s focus into a home security system capable of identifying intruders, which was also finally settled on “Walter”, the robot that fosters the capabilities of being a waiter for restaurants.
 
 Obviously, the team has been flexible and open to suggestions, especially from our lab tutor, who helped us refine our concept, we’ve been communicating well with, and sharing ideas and getting valuable feedback from. The team actively incorporated suggestions, serving the feedback ses-sions as insightful checkpoints to continuous improvement and delivering a high-quality end prod-uct.
