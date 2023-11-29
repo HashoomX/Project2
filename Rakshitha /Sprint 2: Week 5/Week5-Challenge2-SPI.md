@@ -1,5 +1,4 @@
 # Challenge 2 - Serial Peripheral Interface (SPI)
-![image](Rakshitha/Screenshot_2023-11-29_at_8.51.52_PM.png)
 
 The team's goal in this assignment was to connect a Raspberry PI Pico board to the sonar sensor that was installed in the labs. The connections were done in accordance with the instructions on the supplied YouTube video, which demonstrated how to connect a USB cable to a bread board and get a sensor to function. Using the supplied pinout as a guide, we connected the sensor's GND to the PICO board and its VDD to the appropriate pin on the board. The CLK (clock) of the board was connected to the trigger on the sensor. The video said that the physical pins 16, 17, and 19 and 20 might be utilised; however, after investigating deeper and examining the pinout, we discovered that the pins indicated for connection should actually be used. 
 
