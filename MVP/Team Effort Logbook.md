@@ -5,7 +5,7 @@ by Lee Bo Ki
 
 ## Tasks done by everyone
 ### Tasks from week 2-3
-* Familiarise with command-line cseegit
+* Familiarise with command-line cseegit https://cseejira.essex.ac.uk/browse/D201039-1?jql=
 
 * Revise your understanding of diodes/LEDs and npn transistors
 * Research for SPI
