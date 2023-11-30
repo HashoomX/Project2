@@ -13,7 +13,11 @@ CODE: When the duty cycle is increased, the signal spends more time in the "on" 
 ![Circuit Diagram](Rakshitha/Screenshot_2023-11-30_at_1.54.47_PM.png)
 ![Code](Rakshitha/Screenshot_2023-11-30_at_1.55.22_PM.png)
 
-2. **Using direct power connections**: 
+2. **Using direct power connections**: This results in the selection of this implementation strategy, which is simple to use but not particularly effective. Using this approach, the power source's positive end is linked to one of the jumper wires on the breadboard's marking for positive, and the power source's negative end is connected to a jumper wire on the board's marking for negative. Next, the resistor of 100 ohm is connected in series with the negative end of the LED and the negative of the breadboard, and the positive end of the LED is linked in series with the positive. When the LED receives a sufficient quantity of electricity, it turns "ON" and its brightness may be changed to suit the needs. 
+This feature will be primarily utilised by the product to notify the user when their order is ready and will be incorporated into the alert system.
+**Changes**: The team focuses to incorporate on using this circuitry connections and implementing a more efficient code to allow the modulation of the brightness to happen in a more autonomous manner.
+
+![Working LED](Rakshitha/challenge1-week5-LED.jpeg)
 
 
 
