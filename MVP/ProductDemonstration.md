@@ -15,6 +15,7 @@ Working with and understanding the concepts that relate majorly to the project d
 
 
 **RAKSHITHA**
+
 product demonstration by hashem and rakshitha:
 
 In the beginning of our project, we were trying to come up with an idea and design for our autonomous robot car. We thought of trying to make the RC car act as a security in buildings, but we found that major issues will occur during implementation in the future. Therefore, we decided on a more working design which would be having the car behave as a waiter in a restaurant. The purpose of Walter the Waiter is to be able to deliver food to the customer in a careful manner, in which he can communicate with them. This will be done by 3D printing a carrier or trolley that will be attached to the back of the car, responsible for carrying the service to the customer.
