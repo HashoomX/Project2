@@ -6,11 +6,12 @@ Working with and understanding the concepts that relate majorly to the project d
 
 1. **Using model code in Arduino IDE**:
 Using this implementation technique, the Arduino IDE, which comes with the Arduino Pico Core Library, must be loaded with error-free code. The team began configuring the physical components, which include the Raspberry Pi Pico Board, LED, resistor, jumper wires, and a USB cable, as soon as the team was verified with an error-free code. In order to make the connections electrically common and enable current to flow from one end of the board to the other, the Pico Board was mounted to the breadboard along the rows. The Pico Board was linked serially to a 51-ohm resistor, and the LED was connected in parallel. The positive and negative of the breadboard were connected to the Pico Board using jumper wires. Next, a USB cable was used to load the code onto the Pico Board.Double-clicking the reset button on the board causes it to be reset from its prior upload state, enabling the application of the new code[1].
+
+Observations: The code provided works on the Pico Borad but does not transfer the analogue properties onto the LED, this was due to incorrect connections of the jumper wires to the pin numbers on the Pico Board.
+CODE: When the duty cycle is increased, the signal spends more time in the "on" state compared to the "off" state. This typically results in a brighter LED and when the duty cycle is decreased, the signal spends more time in the "off" state, resulting in a dimmer LED.
 ![Circuit connections](Rakshitha/LED_working_by_uploading_the_code.jpeg)
 ![Circuit Diagram](Rakshitha/Screenshot_2023-11-30_at_1.54.47_PM.png)
 ![Code](Rakshitha/Screenshot_2023-11-30_at_1.55.22_PM.png)
-
-Observations: The code provided works on the Pico Borad but does not transfer the analogue properties onto the LED, this was due to incorrect connections of the jumper wires to the pin numbers on the Pico Board.
 
 2. **Using direct power connections**: 
 
