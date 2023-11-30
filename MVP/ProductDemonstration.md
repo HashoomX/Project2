@@ -35,7 +35,8 @@ The four pins that are available for connections on the sensor:
 4. VDD: This pin is connected to the power supply (VCC) of the microcontroller. But additional care is to be taken in terms of voltage levels of the sensor and that of microcontroller; they must be the same.
 
 ![sonar sensor schematic](Rakshitha/Screenshot_2023-11-30_at_7.16.52_PM.png)
-![initial code]()
+![initial code](Rakshitha/Screenshot_2023-11-30_at_7.44.29_PM.png)
+[link to full initial code](https://cseegit.essex.ac.uk/23-24-ce201-col/23-24_CE201-col_team-19/-/blob/master/Rakshitha%20/Sprint%202:%20Week%205/code-spi.ino)
 
 The team after understanding this, connected the sonar distance senor to the bread board, in order to check it before implementing it on the actual Pico Board. During the first execution we having made incoorect connections failed to get the implementation working.
 ![Breadboard initial sonar distance sensor connections](Rakshitha/Week6Challenge2.jpg)
@@ -43,29 +44,39 @@ The team after understanding this, connected the sonar distance senor to the bre
 After, reconsidereing the steps and conductiong further research, the team was successful in making the correct connections on the bread board as well as on the Pico Board on the car. The team then progressed to code the sensor and we were successful at having an error free code. The refernce to the code was from the [link](https://os.mbed.com/users/ejteb/code/HC_SR04_Ultrasonic_Library/)
 This above .cpp and .h code was converted and fully verified without any compilation errors. Due to time constraints we were unable to complete the compilation process, and aim to cover the part from here onwards in the following weeks, while also starting to focus on intensive product developement.
 ![Pico board connections on car to sensor](Rakshitha/Screenshot_2023-11-29_at_8.51.52_PM.png)\
-![modified and working code]()
+![modified and working code](Rakshitha/Screenshot_2023-11-30_at_7.45.42_PM.png)
+[Link to full final working code](https://cseegit.essex.ac.uk/23-24-ce201-col/23-24_CE201-col_team-19/-/blob/master/Rakshitha%20/Sprint%202:%20Week%205/code2-spi.ino)
 
+**BY RAKSHITHA AAKULA RAMACHANDRA**
 
-
-**BY RAKSHITHA**
-
-****Initial Thoughts and Design**
+### Initial Thoughts and Design
 
 In the beginning of our project, we were trying to come up with an idea and design for our autonomous robot car. We thought of trying to make the RC car act as a security in buildings, but we found that major issues will occur during implementation in the future. Therefore, we decided on a more working design which would be having the car behave as a waiter in a restaurant. The purpose of Walter the Waiter is to be able to deliver food to the customer in a careful manner, in which he can communicate with them. 
 
 **3D implementation**
+
 This will be done by 3D printing a carrier or trolley that will be attached to the back of the car, responsible for carrying the service to the customer.
 Furthermore, we intend to 3D print a latch that attaches the back of the car to the trolley, and a latch to open the lid of the box. We also plan on 3D printing a box shaped tray covered by a lid so that the food is kept warm and safe. In addition, we will be either ordering wheels for the trolley or 3D printing it. This will be a more appropriate measure since having the tray being dragged on the ground may cause damage. Initially, we had intended to design Walter with a tray on top of him with 3D printing, but we realized that the weight of the car would make it impossible; hence, causing difficulty in movement. For communication, a speaker that is incorporated in an LED sensor, will let the customer know that his food has arrived. This is done by making an alarm system sound to catch the attention of the customer.
 
 **Sensors and Features**
+
  Our car is designed to have multiple sensors that will help create such a service. These components include: a total of 10 Ultrasonic sensors, a temperature sensor, LED speakers, NFC tags, and a GUI for performing the action of user application and backend programmer interface. The temperature sensor’s purpose is to measure the heat of the food. This will be attached to the tray/trolley holding the food. Walter is intended to be able to move independently from one given point to another such as from table to table or table to kitchen. This is accomplished by utilizing an Arduino IDE and software to measure distances using ultrasonic waves and ultrasonic sensors. Here, the ultrasonic sensor calculates the target location's distance by timing the wave's emission and reception. They effectively serve as proximity sensors, which means they may be used to determine whether barriers are close by or not without encountering them. Furthermore, the use of NFC tags will help the car identify and locate the tables. The design also includes the feature of GUIs (essentially an app) to provide clients the ability to place orders and view the order for verification. A future feature we intend to have in the GUI is the ability to track the order, although this will be difficult to create since a GPS is hard to implement inside a building. Initially, the first step in our project was to make the car move. This was done by having Arduino code connected on the car.
  
- 
- 
+
  **What was done so far**
- 
- 
+
   It was also noted that we tried the LEDs using the breadboard, but we had issues with knowing what transistor to use. After successfully making the RC car move, one future objective of ours is to manipulate the speed of the car. We decided to connect the ultrasonic sensor on the robot car again since it didn't work last time. We connected the pins to the breadboard and added a resistor to it, hence allowing the LED to light up. This is an important concept that needed to be understood since it will be utilized in our main project. Understanding and engaging with project-related concepts like we did is a critical aspect of the team's work. The team focused on exploring Pulse Width Modulation (PWM), a crucial technique enabling users to control basic electronic devices. PWM serves as a foundational concept in adjusting the behavior of electronic devices according to user preferences. Leveraging the capabilities of PWM, the team began their work by applying it to LEDs. This was also talked about in Rakshitha's section in more detail. Another two essential components in the creation of our project, are Eagle software and PCB design. Sensors, motors, and CPUs are arranged in a dependable and space-efficient manner using PCBs. Eagle software helps with circuit simulation, design validation, component integration, and schematic and PCB layout creation. This makes it easier to integrate sensors for communication modules, motor control, and navigation and obstacle detection. The team's ability to construct a customised electronic system with PCB design and Eagle software is essential to the car's accurate functioning as a waiter in a restaurant setting. Our work is found on gitlab and jira, where progress of our team is constantly uploaded there.
 
 
-By hashem.
+**BY HASHEM KAZIHA**
+
+#### Document by:
+**Rakshitha Aakula Ramachandra** covering topics: 
+- Include screenshots (actual screenshots, not mock ups) of all of the facets of the product working.
+- Link consecutive screenshots together with a brief narrative explaining how the product works, e.g. a sentence "Click on OK and it takes you to the next window", "On starting the app, the following window is shown".  This document should not take you a long time to create - it's just pasting photos and adding explanatory sentences between them, so that your MVP is adequately described.
+- Make sure an image of each window of your software is included - so that a person who has not seen the actual demo of the product has a good idea of what your product currently does.
+
+**Hashem Kaziha** covering topics:
+- If your product is a physical device (a hardware product) then you may replace all of the above screenshots by actual photos/vidoes where you feel it is appropriate.
+- Make sure this section includes any functionality/features you are particularly proud of.
+- Indicate clearly which parts of the functionality shown in the screenshots are currently incomplete, and what is likely to change in the final version.  For example if a graph displayed is currently based on static hard-coded data for the MVP, but in the future version the graph will dynamically change depending on fresh data, then point this out explicitly.
