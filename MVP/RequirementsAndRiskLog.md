@@ -50,4 +50,23 @@ This story wasn't assgined to anyone, each team member have to install Audrino o
 
 ![](Fergus/codeExample.png.png)
 ![](Fergus/example2.png)
+
+Risk Log
+
+1.
+
+Story Summary:
+
+[Poor communication between each member could cause issue in the project](https://cseejira.essex.ac.uk/browse/D201039-48)
  
+Likelihood : Rare
+
+Impact: Minor
+
+Story Description:
+
+Each team member should share their idea to everyone.
+
+This Story wasn't assign to any member. We have created a whatsapp group for each team member to join. We shared what we have done for each parts of the project and assign work to each member in the group chat.
+
+![](Fergus/Screenshot_WhatsApp.png)
