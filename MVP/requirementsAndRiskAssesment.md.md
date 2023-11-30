@@ -29,3 +29,5 @@ when lots of parts are involved, they all have to be stored in the same
 place so it easier to manage what parts we have and what is missing. If
 parts are bigger than what can fit in the box, they show be in a close
 proximity to the main box.to make sure part don't go missing.
+
+by Joshua Bennett
