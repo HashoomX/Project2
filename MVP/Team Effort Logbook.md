@@ -29,7 +29,7 @@ by Lee Bo Ki
 ### Tasks from week 4
 #### Challenge 1 -  driving the car
 * https://cseejira.essex.ac.uk/browse/D201039-19?jql=
-* ![]Challenge1.mp4
+* ![Challenge1.mp4]
 
 #### Challenge 2 - Team tasks
 * https://cseejira.essex.ac.uk/browse/D201039-20?jql=
