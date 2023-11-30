@@ -70,3 +70,22 @@ Each team member should share their idea to everyone.
 This Story wasn't assign to any member. We have created a whatsapp group for each team member to join. We shared what we have done for each parts of the project and assign work to each member in the group chat.
 
 ![](Fergus/Screenshot_WhatsApp.png)
+
+2.
+
+Story Summary:
+
+[Failed to upload code on audrino to pico could cause issue on controlling our final product](https://cseejira.essex.ac.uk/browse/D201039-49)
+
+Likelihood : Unlikely
+
+Impact: Major
+
+Story Description:
+
+We need to upload the code provided on Moodle to control different component. For example, car.
+
+This Story wasn't assign to any member. Our team have successfully using the code to drive the carduring the lab.
+
+![](Fergus/Screenshot_2023-10-24_104012-1.png) 
+
