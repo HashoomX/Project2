@@ -84,8 +84,8 @@ Discussed with my team, what component we need to add on the part list.
 
 Week 8
 
-Working on the MVP.
+Working on the MVP RequirementsAndRiskLog.
 
 Week 9
 
-Working on the MVP.
+Working on the MVP RequirementsAndRiskLog.
