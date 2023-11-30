@@ -1,4 +1,4 @@
-<h1>Project Management Log**</h1>
+<h1>Project Management Log</h1>
 <h2>Project management discussion</h2>
 The collaborative journey of the creation of our project has been nothing short of remarkable on demonstrating the team’s adaptability and commitment to delivering a successful end product. Initially, we conceptualised a rover design to capture unknown moving objects in the inspiration of producing a rover for scientific purposes that captures unidentified objects/creatures. This idea immediately shifted the team’s focus into a home security system capable of identifying intruders, which was also finally settled on “Walter”, the robot that fosters the capabilities of being a waiter for restaurants.
 
