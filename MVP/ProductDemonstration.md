@@ -33,6 +33,7 @@ The four pins that are available for connections on the sensor:
 2. TRIGGER: this pin is used to initiate the ultrasonic signal transmission. It is connected to the digital out of the microcontroller. In order to trigger the sensor, a pulse of approximately 10 microsecond can be sent, that way one can measure the distance between the source and the target object.
 3. GND: Ground is connected to the GND of the microcontroller.
 4. VDD: This pin is connected to the power supply (VCC) of the microcontroller. But additional care is to be taken in terms of voltage levels of the sensor and that of microcontroller; they must be the same.
+
 ![sonar sensor schematic](Rakshitha/Screenshot_2023-11-30_at_7.16.52_PM.png)
 ![initial code]()
 
