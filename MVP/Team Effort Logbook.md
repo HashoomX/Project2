@@ -1,7 +1,7 @@
-#Team Effort Logbook
+# Team Effort Logbook
 by Lee BO KI
 
-##Tasks done by everyone
+## Tasks done by everyone
 * Familiarise with command-line cseegit
 * Revise your understanding of diodes/LEDs and npn transistors
 * Research for SPI
