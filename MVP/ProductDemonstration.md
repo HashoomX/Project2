@@ -1,3 +1,20 @@
+# PRODUCT DEMONSTRATION 
+
+## Include screenshots (actual screenshots, not mock ups) of all of the facets of the product working:
+
+Working with and understanding the concepts that relate majorly to the project development is a key issue. The team at first started to work on the topic of **Pulse Width Modulation (PWM)**. PWM is a key topic to get a basic electronic device to be be controlled by the user's will. Taking the advantage of the concpet and functionality of PWM, the team started to work on the LEDs and using PWM's functionality to control the brightness of the LED during it connection time to the power supply. In order to get PWM implemented, we have used two differnt apporaches to achieve the goal.
+1. Using model code in Arduino IDE
+2. Using direct power connections
+
+
+
+
+
+
+
+
+
+**RAKSHITHA**
 product demonstration by hashem and rakshitha:
 
 In the beginning of our project, we were trying to come up with an idea and design for our autonomous robot car. We thought of trying to make the RC car act as a security in buildings, but we found that major issues will occur during implementation in the future. Therefore, we decided on a more working design which would be having the car behave as a waiter in a restaurant. The purpose of Walter the Waiter is to be able to deliver food to the customer in a careful manner, in which he can communicate with them. This will be done by 3D printing a carrier or trolley that will be attached to the back of the car, responsible for carrying the service to the customer.
