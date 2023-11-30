@@ -6,7 +6,7 @@ Working with and understanding the concepts that relate majorly to the project d
 
 1. **Using model code in Arduino IDE**:
 Using this implementation technique, the Arduino IDE, which comes with the Arduino Pico Core Library, must be loaded with error-free code. The team began configuring the physical components, which include the Raspberry Pi Pico Board, LED, resistor, jumper wires, and a USB cable, as soon as the team was verified with an error-free code. In order to make the connections electrically common and enable current to flow from one end of the board to the other, the Pico Board was mounted to the breadboard along the rows. The Pico Board was linked serially to a 51-ohm resistor, and the LED was connected in parallel. The positive and negative of the breadboard were connected to the Pico Board using jumper wires. Next, a USB cable was used to load the code onto the Pico Board.Double-clicking the reset button on the board causes it to be reset from its prior upload state, enabling the application of the new code[1].
-![Circuit connections]
+![Circuit connections](Rakshitha/LED_working_by_uploading_the_code.jpeg)
 ![Circuit Diagram]
 ![Code]
 
