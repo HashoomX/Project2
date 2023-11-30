@@ -26,7 +26,14 @@ As a team we then progressed onto the next stage of the project development, wor
 4. CS: this line is used to select the specific peripheral device that the master wants to communicate with.
 
 This protocol and its functionality is used to understand and implement the working of sonar distance sensors which are required for the car. The ultrasonic/ sonar distance sensor is used to measure the distance of the object / obstacle(in our case), by emitting ultrasonic waves and measuring the time it takes to reflect back the wave. SPI can be employed to interface the sensor with **microcontrollers**. 
+
 **Connections**:
+The four pins that are available for connections on the sensor:
+1. ECHO: the echo pin is used to output the PWM information corresponding to the time taken for the ultrasonic signal to travel to the target object and back. The connection of ECHO on the sensor is made to the digital input of the microcontroller (PICO BOARD). This pin is used to measure the pulse width or the time duration to and fro from an object.
+2. TRIGGER: this pin is used to initiate the ultrasonic signal transmission. It is connected to the digital out of the microcontroller. In order to trigger the sensor, a pulse of approximately 10 microsecond can be sent, that way one can measure the distance between the source and the target object.
+3. GND: Ground is connected to the GND of the microcontroller.
+4. VDD: This pin is connected to the power supply (VCC) of the microcontroller. But additional care is to be taken in terms of voltage levels of the sensor and that of microcontroller; they must be the same.
+
 
 
 
