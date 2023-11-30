@@ -24,12 +24,15 @@ by Lee Bo Ki
 
 * The resistor needed to limit the current through the LED was calculated to be <20mA. After everything has been connected and was attempted to be powered up, the led did not light up.
 * An instrctor has been consulted and they said theoretically it should have worked. Unfortunately no solution was found at the end to solve this problem.
+*Photo of wiring https://cseegit.essex.ac.uk/23-24-ce201-col/23-24_CE201-col_team-19/-/blob/master/Lee%20Bo%20Ki/PHOTO-2023-11-07-10-22-11.jpg
 
 ## Tasks done by everyone but Bo Ki
 ### Tasks from week 4
 #### Challenge 1 -  driving the car
-* https://cseejira.essex.ac.uk/browse/D201039-19?jql=
-* ![Challenge1.mp4]
+* https://cseejira.essex.ac.uk/browse/D201039-19?jql= 
+
+* Video of the car driving: https://cseegit.essex.ac.uk/23-24-ce201-col/23-24_CE201-col_team-19/-/blob/master/Lee%20Bo%20Ki/Challenge1.mp4
+* Code used: https://cseegit.essex.ac.uk/23-24-ce201-col/23-24_CE201-col_team-19/-/blob/master/Lee%20Bo%20Ki/Rakshitha_TraxxasMbedPico_steering_the_car_code_copy.png
 
 #### Challenge 2 - Team tasks
 * https://cseejira.essex.ac.uk/browse/D201039-20?jql=
@@ -44,8 +47,11 @@ by Lee Bo Ki
 * Every member has downloaded Eagle PCB and familiarise with the app
 
 #### Challenge 4 - Team tasks
-https://cseejira.essex.ac.uk/browse/D201039-22?jql=
+* https://cseejira.essex.ac.uk/browse/D201039-22?jql=
+
 * The team's planning phase has been initiated. The team also attempted to use the breadboard and upload the code provided in Moodle to make an LED light up, but it was unsuccessful.
+* Picture of wiring: https://cseegit.essex.ac.uk/23-24-ce201-col/23-24_CE201-col_team-19/-/blob/master/Lee%20Bo%20Ki/LED_working_by_uploading_the_code.jpeg
+
 
 ### Tasks from week 5
 #### Challenge 1 - Pulse width modulation
@@ -53,12 +59,17 @@ https://cseejira.essex.ac.uk/browse/D201039-22?jql=
 
 * The team overcame the initial wiring problems we were having to successfully attach the LED, then observed the PWM and found that the brightness of the LEDs changes when voltage changes.
 
+* Picture of wiring: https://cseegit.essex.ac.uk/23-24-ce201-col/23-24_CE201-col_team-19/-/blob/master/Lee%20Bo%20Ki/0c35989e-1514-4a8a-a216-13ca4acc2663.JPG
+
 #### Challenge 2 - Serial Peripheral Interface (SPI)
 * https://cseejira.essex.ac.uk/browse/D201039-24?jql=
 
 * Finish connecting the circuit on the car with the sensor on the breadboard, vcc to 5V, gnd to ground pin, trigger to GP1 and echo to GP2. 
 
 * Still working on the code on audrino, we fix most of the error for the code but something went wrong when we trying to upload the code on arduino.
+* Pictures of wiring: https://cseegit.essex.ac.uk/23-24-ce201-col/23-24_CE201-col_team-19/-/blob/master/Lee%20Bo%20Ki/Challenge2_week5.png
+
+* https://cseegit.essex.ac.uk/23-24-ce201-col/23-24_CE201-col_team-19/-/blob/master/Lee%20Bo%20Ki/Challenge2_week5.png
 
 ## Tasks done by Hashem, Joshua, Pristine and Fergus
 ### Tasks from week 7
@@ -69,6 +80,8 @@ https://cseejira.essex.ac.uk/browse/D201039-22?jql=
 
 #### Challenge 2 - Moving Forward
 * https://cseejira.essex.ac.uk/browse/D201039-30?jql=
+
+* Video of car moving: https://cseegit.essex.ac.uk/23-24-ce201-col/23-24_CE201-col_team-19/-/blob/master/Lee%20Bo%20Ki/0ce2b8b9-473e-453b-bb36-1ca8ab1e39a7.MOV
 
 
 #### Challenge 3 - Team Challenges
@@ -105,6 +118,8 @@ https://cseejira.essex.ac.uk/browse/D201039-22?jql=
 * Order form in Jira: https://cseejira.essex.ac.uk/browse/D201039-41?jql=
 ## Tasks done by Joshua
 * Requirements and Rish Assesment.md
+
+*https://cseegit.essex.ac.uk/23-24-ce201-col/23-24_CE201-col_team-19/-/blob/master/MVP/risk_report.mvp.md
 
 ## Tasks done by Fergus
 * Requirements and Risk Log.md
