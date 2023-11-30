@@ -22,14 +22,14 @@ by Lee Bo Ki
 #### Challenge 1 - Pulse Width Modulation (PWM)
 * https://cseejira.essex.ac.uk/browse/D201039-26?jql=
 
-* We calculated the resistor we need to limit the current through the LED to <20mA. After we have connected everything and attempt to power it up, the led didn't light up.
-* We have consulted the instructor and they said theoretically it should have worked. Unfortunately no solution was found at the end to solve this problem.
+* The resistor needed to limit the current through the LED was calculated to be <20mA. After everything has been connected and was attempted to be powered up, the led did not light up.
+* An instrctor has been consulted and they said theoretically it should have worked. Unfortunately no solution was found at the end to solve this problem.
 
 ## Tasks done by everyone but Bo Ki
 ### Tasks from week 4
 #### Challenge 1 -  driving the car
 * https://cseejira.essex.ac.uk/browse/D201039-19?jql=
-
+* ![]Challenge1.mp4
 
 #### Challenge 2 - Team tasks
 * https://cseejira.essex.ac.uk/browse/D201039-20?jql=
