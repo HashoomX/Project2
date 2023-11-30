@@ -17,6 +17,7 @@ This feature will be primarily utilised by the product to notify the user when t
 **Changes**: The team focuses to incorporate on using this circuitry connections and implementing a more efficient code to allow the modulation of the brightness to happen in a more autonomous manner.
 
 ![Working LED](Rakshitha/challenge1-week5-LED.jpeg)
+![power supply](Rakshitha/power_supply.jpeg)
 
 ### SPI:
 As a team we then progressed onto the next stage of the project development, working with **Serial Peripheral Interface (SPI)**. SPI is synchronous serial communication protocol, that involves transfer of data between a master device and one/more peripheral device. SPI typically has 4 communication lines:
