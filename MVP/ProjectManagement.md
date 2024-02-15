@@ -33,49 +33,49 @@ Fortunately, our communication style is not just about talking but also about li
 <h2>Sprint Burndown Charts</h2>
 <h6>Week 2 chart:</h6>
 
-![](Khalid/burndown-week2.png "week 2")
+![](./images/burndown-week2.png "week 2")
 
 ---
 
 <h6>Week 3 chart:</h6>
 
-![](Khalid/burndown-week3.png "(week 3)")
+![](./images/burndown-week3.png "(week 3)")
 
 ---
 
 <h6>Week 4 chart:</h6>
 
-![](Khalid/burndown-week4.png "(week 4)")
+![](./images/burndown-week4.png "(week 4)")
 
 ---
 
 <h6>Week 5 chart:</h6>
 
-![](Khalid/burndown-week5.png "(week 5)")
+![](./images/burndown-week5.png "(week 5)")
 
 ---
 
 <h6>Week 6 chart:</h6>
 
-![](Khalid/burndown-week6.png "(week 6")
+![](./images/burndown-week6.png "(week 6")
 
 ---
 
 <h6>Week 7 chart:</h6>
 
-![](Khalid/burndown-week7.png "(week 7)")
+![](./images/burndown-week7.png "(week 7)")
 
 ---
 
 <h6>Week 8 chart:</h6>
 
-![](Khalid/burndown-week8.png "(week 8)")
+![](./images/burndown-week8.png "(week 8)")
 
 ---
 
 <h6>Week 9 chart:</h6>
 
-![](Khalid/burndown-week9.png "week 9")
+![](./images/burndown-week9.png "week 9")
 
 ---
 
@@ -90,7 +90,7 @@ Future sprints will be more organize with commitment from each mamber, keeping o
 
 <h2>Product Backlog</h2>
 
-![](Khalid/backlog_2023-11-30_.png)
+![](./images/backlog_2023-11-30_.png)
 
 <h2>Summary</h2>
 If your team has anything else they want to demonstrate, e.g. advanced project management tools, reporting graphs with suitable explanation and interpretation, advanced use of Jira (e.g. issue links, epics, versions), or continuous integration tools, then include a summary here.
