@@ -8,16 +8,16 @@ Using this implementation technique, the Arduino IDE, which comes with the Ardui
 **Observations**: The code provided works on the Pico Borad but does not transfer the analogue properties onto the LED, this was due to incorrect connections of the jumper wires to the pin numbers on the Pico Board.
 CODE: When the duty cycle is increased, the signal spends more time in the "on" state compared to the "off" state. This typically results in a brighter LED and when the duty cycle is decreased, the signal spends more time in the "off" state, resulting in a dimmer LED.
 
-![Circuit connections](Rakshitha/LED_working_by_uploading_the_code.jpeg)
-![Circuit Diagram](Rakshitha/Screenshot_2023-11-30_at_1.54.47_PM.png)
+![Circuit connections](./images/LED_working_by_uploading_the_code.jpeg)
+![Circuit Diagram](./images/Screenshot_2023-11-30_at_1.54.47_PM.png)
 ![Code](Rakshitha/Screenshot_2023-11-30_at_1.55.22_PM.png)
 
 2. **Using direct power connections**: This results in the selection of this implementation strategy, which is simple to use but not particularly effective. Using this approach, the power source's positive end is linked to one of the jumper wires on the breadboard's marking for positive, and the power source's negative end is connected to a jumper wire on the board's marking for negative. Next, the resistor of 100 ohm is connected in series with the negative end of the LED and the negative of the breadboard, and the positive end of the LED is linked in series with the positive. When the LED receives a sufficient quantity of electricity, it turns "ON" and its brightness may be changed to suit the needs. 
 This feature will be primarily utilised by the product to notify the user when their order is ready and will be incorporated into the alert system.
 **Changes**: The team focuses to incorporate on using this circuitry connections and implementing a more efficient code to allow the modulation of the brightness to happen in a more autonomous manner.
 
-![Working LED](Rakshitha/challenge1-week5-LED.jpeg)
-![power supply](Rakshitha/power_supply.jpeg)
+![Working LED](./images/challenge1-week5-LED.jpeg)
+![power supply](./images/power_supply.jpeg)
 
 ### SPI:
 As a team we then progressed onto the next stage of the project development, working with **Serial Peripheral Interface (SPI)**. SPI is synchronous serial communication protocol, that involves transfer of data between a master device and one/more peripheral device. SPI typically has 4 communication lines:
@@ -35,17 +35,17 @@ The four pins that are available for connections on the sensor:
 3. GND: Ground is connected to the GND of the microcontroller.
 4. VDD: This pin is connected to the power supply (VCC) of the microcontroller. But additional care is to be taken in terms of voltage levels of the sensor and that of microcontroller; they must be the same.
 
-![sonar sensor schematic](Rakshitha/Screenshot_2023-11-30_at_7.16.52_PM.png)
+![sonar sensor schematic](./images/Screenshot_2023-11-30_at_7.16.52_PM.png)
 ![initial code](Rakshitha/Screenshot_2023-11-30_at_7.44.29_PM.png)
 [link to full initial code](https://cseegit.essex.ac.uk/23-24-ce201-col/23-24_CE201-col_team-19/-/blob/master/Rakshitha%20/Sprint%202:%20Week%205/code-spi.ino)
 
 The team after understanding this, connected the sonar distance senor to the bread board, in order to check it before implementing it on the actual Pico Board. During the first execution we having made incoorect connections failed to get the implementation working.
-![Breadboard initial sonar distance sensor connections](Rakshitha/Week6Challenge2.jpg)
+![Breadboard initial sonar distance sensor connections](./images/Week6Challenge2.jpg)
 
 After, reconsidereing the steps and conductiong further research, the team was successful in making the correct connections on the bread board as well as on the Pico Board on the car. The team then progressed to code the sensor and we were successful at having an error free code. The refernce to the code was from the [link](https://os.mbed.com/users/ejteb/code/HC_SR04_Ultrasonic_Library/)
 This above .cpp and .h code was converted and fully verified without any compilation errors. Due to time constraints we were unable to complete the compilation process, and aim to cover the part from here onwards in the following weeks, while also starting to focus on intensive product developement.
-![Pico board connections on car to sensor](Rakshitha/Screenshot_2023-11-29_at_8.51.52_PM.png)\
-![modified and working code](Rakshitha/Screenshot_2023-11-30_at_7.45.42_PM.png)
+![Pico board connections on car to sensor](./images/Screenshot_2023-11-29_at_8.51.52_PM.png)\
+![modified and working code](./images/Screenshot_2023-11-30_at_7.45.42_PM.png)
 [Link to full final working code](https://cseegit.essex.ac.uk/23-24-ce201-col/23-24_CE201-col_team-19/-/blob/master/Rakshitha%20/Sprint%202:%20Week%205/code2-spi.ino)
 
 **BY RAKSHITHA AAKULA RAMACHANDRA**
