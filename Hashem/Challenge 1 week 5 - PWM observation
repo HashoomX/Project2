@@ -1,3 +1,0 @@
-The frequency (pwm.freq) instructs the Raspberry Pi Pico on how frequently to turn the LED's power on and off.
-
-The duty cycle instructs the LED on how long to turn on for each operation. In MicroPython, this can vary from 0 to 65025 on Raspberry Pi Pico. The LED would remain bright as 65025 would be present 100% of the time. It should be on for half the time if the value is close to 32512.
