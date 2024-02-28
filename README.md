@@ -4,6 +4,10 @@
 
 ## Software Stack
 
+## Directory Structure
+
+- [source_code](./source_code/) - Production source code for the project
+
 ## Part's List
 
 ## Compilation Steps
