@@ -12,7 +12,7 @@ Walter is designed to work as an autonomous system in a restaurant, to provide q
     - PlatformIO IDE
     - Arduino
 - Languages: C/C++
-- App: MIT App Inventor
+- App: [MIT App Inventor](https://appinventor.mit.edu)
 
 ## Directory Structure
 
