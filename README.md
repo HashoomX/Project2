@@ -37,9 +37,9 @@ Walter is designed to work as an autonomous system in a restaurant, to provide q
 
 ## Libraries Used
 
-- arduino-libraries/Servo@^1.2.1
-- https://github.com/Martinsos/arduino-lib-hc-sr04.git
-- https://github.com/miguelbalboa/rfid.git
+- Servo Motors: https://github.com/arduino-libraries/Servo
+- HCSR04 Sensor: https://github.com/Martinsos/arduino-lib-hc-sr04.git
+- MFRC522 Sensor: https://github.com/miguelbalboa/rfid.git
 
 
 ## Contributions
