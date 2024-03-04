@@ -45,6 +45,8 @@
 
 MFRC522 mfrc522(SS_PIN, RST_PIN);  // Create MFRC522 instance
 
+const byte UID_check[4] = {67,90,67,4};
+
 void setup() {
 	Serial.begin(9600);		// Initialize serial communications with the PC
 	while (!Serial);		// Do nothing if no serial port is opened (added for Arduinos based on ATMEGA32U4)
@@ -71,11 +73,16 @@ void loop() {
   // Serial.println(String((int)mfrc522.uid.uidByte));
   Serial.print(F("Card UID:"));
 	for (byte i = 0; i < mfrc522.uid.size; i++) {
-		if(mfrc522.uid.uidByte[i] < 0x10)
-			Serial.print(F(" 0"));
-		else
-			Serial.print(F(" "));
-		Serial.print(mfrc522.uid.uidByte[i], HEX);
+		// if(mfrc522.uid.uidByte[i] < 0x10)
+		// 	Serial.print(F(" 0"));
+		// else
+		// 	Serial.print(F(" "));
+		Serial.print(mfrc522.uid.uidByte[i]);
+		if(mfrc522.uid.uidByte[i] == UID_check[i]) {
+      		Serial.println("Same!");
+    	} else {
+			Serial.println("Not Same!");
+		}
 	} 
 	Serial.println();
 }
