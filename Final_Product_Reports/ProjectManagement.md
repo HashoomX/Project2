@@ -24,11 +24,19 @@ Communication, vital to project success, relies on WhatsApp for quick exchanges 
 
 week 17 chart
 
+![week 17 burndown chart](.Final_Product_Reports/images/week_17.png)
+
 week 18 chart
+
+![week 18 burndown chart](.Final_Product_Reports/images/week_18.png)
 
 week 19 chart
 
+![week 19 burndown chart](.Final_Product_Reports/images/week_19.png)
+
 week 20 chart
+
+![week 20 burndown chart](.Final_Product_Reports/images/week_20.png)
 
 ________________________________________
 
@@ -40,7 +48,7 @@ ________________________________________
 
 # Product Backlog:
 
-
+![Backlog](.Final_Product_Reports/images/backlog.png)
 
 ________________________________________
 
