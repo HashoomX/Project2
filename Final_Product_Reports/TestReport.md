@@ -12,7 +12,7 @@
 - Working: Adapted the test code to programmatically set the angke and direction rather than using the potentiometer. 
 - Results:
 
-### [Single HCSR04 Sensor Test:](../tests/multiple_hcsr04_test/)
+### [Single and Two HCSR04 Sensor(s) Test:](../tests/multiple_hcsr04_test/)
 
 **Goal: Getting a single HCSR04 sensor to measure distances and print it on the Serial Monitor.**
 
@@ -21,6 +21,13 @@
 - Working: Tested an open source HCSR04 library to read the distance measured by the ultrasonic sensors. Connect one sensor to the Raspberry Pi Pico.
 
 #### Results:
+![Single HC-SR04 Test on Serial Monitor](./images/Single_HCSR04_Test.png)
+
+![Single Sensor on the car](./images/Single_Sensor_on_the_car.png)
+
+![Two HC-SR04 Test on Serial Monitor](./images/Two_HCSR04_Test.png)
+
+![Two Sensors on the car](./images/Two_sensors_on_the_car.png)
 
 ### [Multiple HCSR04 Sensors Test:](../tests/multi_sensor_test_6_HCSR04/)
 
@@ -41,6 +48,13 @@
 - Working: The ultrasonic sensor reads the distance and changes the motor direction when the distance is below the thershold.
 
 #### Results:
+[Video of the Test](./images/obstacle_avoidacnce_1_sensor.mp4)
+
+![Obstacle Avoidance for a Single Sensor Test: Safe Distance](./images/Obstacle_avoidance_1_sensor.png)
+
+![Obstacle Avoidance for a Single Sensor Test: Unsafe Distance](./images/obstacle_avoidance_1_sensor_test.png)
+
+
 
 ### [Obstacle Avoidance for Two Sensors:](../tests/obstacle_avoidance_test_2/)
 
@@ -51,6 +65,11 @@
 - Working: The program covers all the cases for two sensors and the corresponding motor direction.
 
 #### Results:
+[Video for the 2 Sensors Test](./images/Two_sensors_obstacle_avoidance.mp4)
+
+![Obstacle Avoidance for 2 Sensors Test 1](./images/obstacle_avoidance_2sensors_test1.png)
+
+![Obstacle Avoidance for 2 Sensors Test 2](./images/obstacle_avoidance_2sensors_test2.png)
 
 ### [Obstacle Avoidance with 3 Sensors:](../tests/obstacle_avoidance_test_3/)
 
@@ -81,3 +100,8 @@
 - Working: Reads the UID and dump the information using the library. Used the library source code to extract the UID only, and match it with a constant.
 
 #### Results:
+![RFID RC522 test with ESP23 for a correct match UID](./images/RFID_ESP32_TEST_1.png)
+
+![RFID RC522 test with ESP32 for an in-correct match of UID](./images/RFID_ESP32_TEST_2.png)
+
+![RFID_ESP32](./images/RFID_ESP32_1.png)
