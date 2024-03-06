@@ -1,6 +1,8 @@
 <h1>Product Context</h1>
 <h2>Legal</h2>
-Regarding legal issues, we make sure that our project complies with intellectual property laws and regulations and that any proprietary software or technology we use is compliant with such laws in order to protect the rights of its original creators or owners. The integration of open-source software libraries into our project, for example, not only provide cost-effective solutions but also enhanced the robustness and overall functionality of the coding in our project. Benefitting from the open-source libraries, we were provided with resources that accelerated the development process.
+Regarding legal issues, we make sure that our project complies with intellectual property laws and regulations and that any proprietary software or technology we use is compliant with such laws in order to protect the rights of its original creators or owners.
+
+The integration of open-source software libraries into our project, for example, not only provide cost-effective solutions but also enhanced the robustness and overall functionality of the coding in our project. Benefitting from the open-source libraries, we were provided with resources that accelerated the development process.
 
 To make sure everything was done legally, we reviewed all relevant regulations, particularly those pertaining to intellectual property. Before taking any action to reduce the possibility of problems resulting from unauthorised usage, such as consulting our team's supervisor about the products we ordered, any licences or permits needed for the use of particular technologies or resources were already automatically obtained.
 
