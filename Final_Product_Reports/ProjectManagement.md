@@ -18,8 +18,9 @@ Points to improving some of the scrum meetings:
 5- Each point brought out is reviewed in the end for final assessment and validation.
 
 # Communication & Issues:
-Communication, vital to project success, relies on WhatsApp for quick exchanges and accessible sharing of ideas. It fosters collaboration and swift decision-making. Zoom meetings enable in-depth discussions and collaborative problem-solving. Challenges include prolonged decision-making due to abundant ideas and the need for prioritization. Our inclusive communication style ensures all perspectives are considered, leading to well-rounded decisions.________________________________________
+Communication, vital to project success, relies on WhatsApp for quick exchanges and accessible sharing of ideas. It fosters collaboration and swift decision-making. Zoom meetings enable in-depth discussions and collaborative problem-solving. Challenges include prolonged decision-making due to abundant ideas and the need for prioritization. Our inclusive communication style ensures all perspectives are considered, leading to well-rounded decisions.
 
+________________________________________
 # Sprint Burndown Charts:
 
 week 17 chart
