@@ -80,6 +80,9 @@
 - Working: The program evaluates the distances received from all the three sensors and change the directions of the motors correspondingly.
 
 #### Results:
+[Video for 3 Sensors Test](./images/3sensors_test.mp4)
+
+![Obstacle Avoidance 3 Sensors Test](./images/3_sensors_obstacle_avoidance_test.png)
 
 ### [Obstacle Avoidance with 4 Sensors:](../tests/obstacle_avoidance_test_4/)
 
@@ -90,6 +93,9 @@
 - Working: The program avoids obstacles from all the four directions and changes the directions accordingly. 
 
 #### Results:
+[Video for obstacle avoidance with 4 sensors: Test 1](./images/4_sensors_obstacle_avoidance.mp4)
+
+[Video for obstacle avoidance with 4 sensors: Test 2](./images/4_sensors_obstacle_avoidance_2.mp4)
 
 ### [RFID RC522 Test with ESP32 Developer Kit](/tests/RFID_test_ESP/)
 
@@ -105,3 +111,35 @@
 ![RFID RC522 test with ESP32 for an in-correct match of UID](./images/RFID_ESP32_TEST_2.png)
 
 ![RFID_ESP32](./images/RFID_ESP32_1.png)
+
+### [Walter MIT App Test 1](../tests/apks/WalterTheWaiter_app_test1.apk)
+
+#### Test: 
+- Test apk: [Test_1_apk](../tests/apks/WalterTheWaiter_app_test1.apk) 
+- Working: Displayed the app's initial user interface (UI), which had a straightforward green background with straightforward buttons for robot activation and deactivation as well as Bluetooth connectivity. This prototype showed successful Bluetooth device pairing performance, despite its lack of visual flare.
+
+#### Results:
+
+### [Walter MIT App Test 2](../tests/apks/WalterTheWaiter_app_test2.apk)
+
+#### Test:
+- Test apk: [Test_2_apk](../tests/apks/WalterTheWaiter_app_test2.apk)
+- Working: A new user interface design was shown, featuring symbolic buttons for the start and stop functions. But because both symbols were the same, it became confusing and impossible to tell the two functions apart. Not only that, but the symbols selected were inconsistent with the app's intended use, they looked like the ones used for music listening. The general look was still dull, with simple backdrops adding to the lacklustre style. The Bluetooth connection held steady. Bluetooth connectivity remained consistent, though.
+
+#### Results:
+
+### [Walter MIT App Test 3](../tests/apks/WalterTheWaiter_app_test3.apk)
+
+#### Test:
+- Test apk: [Test_3_apk](../tests/apks/WalterTheWaiter_app_test3.apk)
+- Working: The user interface was further improved by adding a splash screen with the name of the application and appropriate robotic and restaurant-themed visuals. Bright buttons were added when the screen changed to the main one. Each button had a clear label with text explaining what it did as well as matching symbols for the functions of start, stop, and Bluetooth connection. Despite these enhancements, testing revealed problems with button proportions, giving the appearance of being stretched, which negatively impacted the user experience overall. The Bluetooth connection held steady. Bluetooth connectivity remained consistent.
+
+#### Results:
+
+### [Walter MIT App Test 4](../tests/apks/WalterTheWaiter_app_test4.apk)
+
+#### Test:
+- Test apk: [Test_4_apk](../tests/apks/WalterTheWaiter_app_test4.apk)
+- Working: Button sizes were modified to fit the screen properly, addressing the dimensional concerns from the previous iteration. The Bluetooth connection held steady. Bluetooth connectivity remained consistent.
+
+#### Results:
