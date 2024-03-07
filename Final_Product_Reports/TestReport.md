@@ -119,6 +119,7 @@
 - Working: Displayed the app's initial user interface (UI), which had a straightforward green background with straightforward buttons for robot activation and deactivation as well as Bluetooth connectivity. This prototype showed successful Bluetooth device pairing performance, despite its lack of visual flare.
 
 #### Results:
+![Test 1](./images/old_ui_prototype_1_WTW_App.jpg)
 
 ### [Walter MIT App Test 2](../tests/apks/WalterTheWaiter_app_test2.apk)
 
@@ -127,6 +128,7 @@
 - Working: A new user interface design was shown, featuring symbolic buttons for the start and stop functions. But because both symbols were the same, it became confusing and impossible to tell the two functions apart. Not only that, but the symbols selected were inconsistent with the app's intended use, they looked like the ones used for music listening. The general look was still dull, with simple backdrops adding to the lacklustre style. The Bluetooth connection held steady. Bluetooth connectivity remained consistent, though.
 
 #### Results:
+![Test 2](./images/old_ui_prototype_WTW_App.png)
 
 ### [Walter MIT App Test 3](../tests/apks/WalterTheWaiter_app_test3.apk)
 
@@ -134,7 +136,6 @@
 - Test apk: [Test_3_apk](../tests/apks/WalterTheWaiter_app_test3.apk)
 - Working: The user interface was further improved by adding a splash screen with the name of the application and appropriate robotic and restaurant-themed visuals. Bright buttons were added when the screen changed to the main one. Each button had a clear label with text explaining what it did as well as matching symbols for the functions of start, stop, and Bluetooth connection. Despite these enhancements, testing revealed problems with button proportions, giving the appearance of being stretched, which negatively impacted the user experience overall. The Bluetooth connection held steady. Bluetooth connectivity remained consistent.
 
-#### Results:
 
 ### [Walter MIT App Test 4](../tests/apks/WalterTheWaiter_app_test4.apk)
 
@@ -143,3 +144,34 @@
 - Working: Button sizes were modified to fit the screen properly, addressing the dimensional concerns from the previous iteration. The Bluetooth connection held steady. Bluetooth connectivity remained consistent.
 
 #### Results:
+![Test image](./images/screen1_splash_screen_WTW_App.png)
+![Test image 2](./images/screen2_buttons_screen_WTW_App.png)
+
+### [ESP32 Bluetooth Setup](../tests/esp32_test_bt/)
+
+**Goal: To setup the ESP32 Bluetooth**
+
+#### Test:
+- Test code: [ESP32_bluetooth_setup](../tests/esp32_test_bt/)
+- Working: The ESP32 connects to the Andriod phone using a bluetooth serial monitor. 
+
+#### Results:
+![ESP32 bt setup 1](./images/esp32_bt_setup.png)
+
+![ESP32 bt setup 2](./images/bt_setup_2.jpeg)
+
+### [ESP32 and Pico UART Communication](../tests/obstacle_avoidance_and_rfid_2/) 
+
+**Goal: To communicate bytes between the ESP32 and the Pico.**
+
+#### Test:
+- Test code:[UART_communication](../tests/obstacle_avoidance_and_rfid_2/)
+[UART_Communication_code_2](../tests/obstacle_avoidance_and_rfid_test3/)
+- Working: The messages sent from the ESP32 is communicated with the Pico and is displayed on the Serial Monitor. 
+- To work until demo week: We aim to communicate the match message to the Pico in order to halt the car when the card is read.
+
+#### Results: 
+
+![Test 1](./images/esp_pico_uart.png)
+
+
