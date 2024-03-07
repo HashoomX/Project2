@@ -133,6 +133,3 @@ References:
 
 
 
-```
-int i = 2;
-```
