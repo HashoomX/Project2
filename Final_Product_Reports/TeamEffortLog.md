@@ -9,11 +9,20 @@
 - https://cseejira.essex.ac.uk/browse/D201039-57
 
 ### Week 18
-* Standup Meeting 30/1 https://cseejira.essex.ac.uk/browse/D201039-53
-* Writing the code that makes the robot move with the sensors https://cseejira.essex.ac.uk/browse/D201039-54
-* Uploaded and showed supervisors the code
-* https://cseejira.essex.ac.uk/browse/D201039-55
-* https://cseejira.essex.ac.uk/browse/D201039-56
+
+- Standup Meeting held on 30/1 
+https://cseejira.essex.ac.uk/browse/D201039-53
+- Writing the code that makes the robot move with the sensors
+https://cseejira.essex.ac.uk/browse/D201039-54
+- Uploaded and showed supervisor the code
+- https://cseejira.essex.ac.uk/browse/D201039-55
+- https://cseejira.essex.ac.uk/browse/D201039-56
+
+#### Done by Rakshitha
+- Understood the Traxxas motor code and reprogrammed the original code 
+[Test link](../tests/trax_motor_test)
+- Cleaned the gitlab repository 
+
 
 ### Week 19
 
