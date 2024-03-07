@@ -21,16 +21,16 @@
 - Working: Tested an open source HCSR04 library to read the distance measured by the ultrasonic sensors. Connect one sensor to the Raspberry Pi Pico.
 
 #### Results:
-<img src="./images/Single_HCSR04_Test.png" alt="drawing" width="200"/>
+<img src="./images/Single_HCSR04_Test.png" alt="drawing" width="400"/>
 <!-- ![Single HC-SR04 Test on Serial Monitor](./images/Single_HCSR04_Test.png) -->
 
-<img src="./images/Single_Sensor_on_the_car.png" alt="drawing" width="200"/>
+<img src="./images/Single_Sensor_on_the_car.png" alt="drawing" width="400"/>
 <!-- ![Single Sensor on the car](./images/Single_Sensor_on_the_car.png) -->
 
-<img src="./images/Two_HCSR04_Test.png" alt="drawing" width="200"/>
+<img src="./images/Two_HCSR04_Test.png" alt="drawing" width="400"/>
 
 
-<img src="./images/Two_sensors_on_the_car.png" alt="drawing" width="200"/>
+<img src="./images/Two_sensors_on_the_car.png" alt="drawing" width="400"/>
 
 
 <!-- ![Two Sensors on the car](./images/Two_sensors_on_the_car.png) -->
@@ -56,11 +56,11 @@
 #### Results:
 [Video of the Test](./images/obstacle_avoidacnce_1_sensor.mp4)
 
-<img src="./images/Obstacle_avoidance_1_sensor.png" alt="drawing" width="200"/>
-<!-- ![Obstacle Avoidance for a Single Sensor Test: Safe Distance](./images/Obstacle_avoidance_1_sensor.png) -->
+<!-- <img src="./images/Obstacle_avoidance_1_sensor.png" alt="drawing" width="200"/> -->
+![Obstacle Avoidance for a Single Sensor Test: Safe Distance](./images/Obstacle_avoidance_1_sensor.png)
 
-<img src="./images/obstacle_avoidance_1_sensor_test.png" alt="drawing" width="200"/>
-<!-- ![Obstacle Avoidance for a Single Sensor Test: Unsafe Distance](./images/obstacle_avoidance_1_sensor_test.png) -->
+<!-- <img src="./images/obstacle_avoidance_1_sensor_test.png" alt="drawing" width="200"/> -->
+![Obstacle Avoidance for a Single Sensor Test: Unsafe Distance](./images/obstacle_avoidance_1_sensor_test.png)
 
 
 
