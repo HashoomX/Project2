@@ -37,7 +37,9 @@ Walter is designed to work as an autonomous system in a restaurant, to provide q
 2. Install PlatformIO IDE from VSCode extension market place [here](https://marketplace.visualstudio.com/items?itemName=platformio.platformio-ide).
 3. Open a project from [tests](./tests/) or [source_code](./source_code/). 
 4. There are two ways to complie:
+
 ![PIO buttons](./Final_Product_Reports/images/compliation%20steps.png)
+
 5. GUI Method:
     - Use the buttons annotated above to complie, uplaod and use the serial monitor to view the messages.
 6. Terminal Method:
