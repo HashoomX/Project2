@@ -21,16 +21,16 @@
 - Working: Tested an open source HCSR04 library to read the distance measured by the ultrasonic sensors. Connect one sensor to the Raspberry Pi Pico.
 
 #### Results:
-<img src="./images/Single_HCSR04_Test.png" alt="drawing" width="600"/>
+<img src="./images/Single_HCSR04_Test.png" alt="drawing" width="600"/><br> 
 <!-- ![Single HC-SR04 Test on Serial Monitor](./images/Single_HCSR04_Test.png) -->
 
-<img src="./images/Single_Sensor_on_the_car.png" alt="drawing" width="400"/>
+<img src="./images/Single_Sensor_on_the_car.png" alt="drawing" width="400"/><br> 
 <!-- ![Single Sensor on the car](./images/Single_Sensor_on_the_car.png) -->
 
-<img src="./images/Two_HCSR04_Test.png" alt="drawing" width="400"/>
+<img src="./images/Two_HCSR04_Test.png" alt="drawing" width="400"/><br> 
 
 
-<img src="./images/Two_sensors_on_the_car.png" alt="drawing" width="600"/>
+<img src="./images/Two_sensors_on_the_car.png" alt="drawing" width="600"/><br> 
 
 
 <!-- ![Two Sensors on the car](./images/Two_sensors_on_the_car.png) -->
