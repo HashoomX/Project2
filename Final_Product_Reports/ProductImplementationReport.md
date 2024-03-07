@@ -1,5 +1,7 @@
 # Project implementation 
 
+![Architecture Diagram](./images/Architecture%20diagram.png)
+
 ## HC-SR04 Sensors:
 The project’s function simplified is to have a car that’s uses ultrasonic sensor to avoid obstacles while delivering food from point A to point B and return to point A or go to another point.
 
@@ -100,3 +102,32 @@ void loop()
     }
 }
 ```
+## MIT App Inventor
+
+![Walter App](./images/screen1_splash_screen_WTW_App.png)
+
+We used MIT App inventor to implement an app with bluetooth functionality.
+
+## Imported Libraries
+
+### Pico
+On the Pico board we used [Servo Library](https://github.com/arduino-libraries/Servo) to control the `esc` and the `steer` of the car. 
+
+### HCSR04 
+For the ultrasonic sensors, the library used is [HCSR04 Library](https://github.com/Martinsos/arduino-lib-hc-sr04.git), allowing the car to read the distance between the obstacle and the car. 
+
+### ESP32
+
+#### Bluetooth 
+Bluetooth is used to communicate with the App. The library could not be linked as it is built-in library in Ardunio framework (Hardware Abstraction Layer)
+
+#### RFID
+The [MFRC522 Library](https://github.com/miguelbalboa/rfid.git) which is used to read and dump the UID and other meta data of the RFID card or fob. 
+
+### MLX90614 
+The [MLX90614 Temperature Sensor Library](https://github.com/stevemarple/MLX90614.git) is used to measure temperatures using I2C.
+
+## Known Issues
+- The speed of the motors cannot be controlled. This makes the obstacle avoidance less versatile. 
+- The App doesn't discover nearby bluetooth peripherals.
+- The temperature sensor is not integrated and tested.
