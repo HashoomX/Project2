@@ -10,7 +10,7 @@
 - Test code: [trax_motor_test](../tests/trax_motor_test/)
 - Movement Test: From the initial code, `Servo esc` is used to control the direction of movement. Range of values that determine the direction is from 0 to 180, reverse to drive forward respectively and value 90 indicates a stop. `Servo steer` on the other hand is used to change the direction towards the sides. 
 - Working: Adapted the test code to programmatically set the angke and direction rather than using the potentiometer. 
-- Results:
+
 
 ### [Single and Two HCSR04 Sensor(s) Test:](../tests/multiple_hcsr04_test/)
 
@@ -27,10 +27,10 @@
 <img src="./images/Single_Sensor_on_the_car.png" alt="drawing" width="400"/><br> 
 <!-- ![Single Sensor on the car](./images/Single_Sensor_on_the_car.png) -->
 
-<img src="./images/Two_HCSR04_Test.png" alt="drawing" width="400"/><br> 
+<img src="./images/Two_HCSR04_Test.png" alt="drawing" width="600"/><br> 
 
 
-<img src="./images/Two_sensors_on_the_car.png" alt="drawing" width="600"/><br> 
+<img src="./images/Two_sensors_on_the_car.png" alt="drawing" width="400"/><br> 
 
 
 <!-- ![Two Sensors on the car](./images/Two_sensors_on_the_car.png) -->
@@ -43,7 +43,6 @@
 - Test code: [Multiple_Sensor_Test](../tests/multi_sensor_test_6_HCSR04/)
 - Working: Tested the library with multiple sensors to check the capability of the library.
 
-#### Results:
 
 ### [Obstacle Avoidance for a Single Sensor Test:](../tests/Obstacle_avoidance_1HCSR04/)
 
@@ -56,11 +55,11 @@
 #### Results:
 [Video of the Test](./images/obstacle_avoidacnce_1_sensor.mp4)
 
-<!-- <img src="./images/Obstacle_avoidance_1_sensor.png" alt="drawing" width="200"/> -->
-![Obstacle Avoidance for a Single Sensor Test: Safe Distance](./images/Obstacle_avoidance_1_sensor.png)
+<img src="./images/Obstacle_avoidance_1_sensor.png" alt="drawing" width="600"/><br> 
+<!-- ![Obstacle Avoidance for a Single Sensor Test: Safe Distance](./images/Obstacle_avoidance_1_sensor.png) -->
 
-<!-- <img src="./images/obstacle_avoidance_1_sensor_test.png" alt="drawing" width="200"/> -->
-![Obstacle Avoidance for a Single Sensor Test: Unsafe Distance](./images/obstacle_avoidance_1_sensor_test.png)
+<img src="./images/obstacle_avoidance_1_sensor_test.png" alt="drawing" width="400"/><br> 
+<!-- ![Obstacle Avoidance for a Single Sensor Test: Unsafe Distance](./images/obstacle_avoidance_1_sensor_test.png) -->
 
 
 
@@ -75,9 +74,11 @@
 #### Results:
 [Video for the 2 Sensors Test](./images/Two_sensors_obstacle_avoidance.mp4)
 
-![Obstacle Avoidance for 2 Sensors Test 1](./images/obstacle_avoidance_2sensors_test1.png)
+<img src="./images/obstacle_avoidance_2sensors_test1.png" alt="drawing" width="600"/><br> 
+<!-- ![Obstacle Avoidance for 2 Sensors Test 1](./images/obstacle_avoidance_2sensors_test1.png) -->
 
-![Obstacle Avoidance for 2 Sensors Test 2](./images/obstacle_avoidance_2sensors_test2.png)
+<img src="./images/obstacle_avoidance_2sensors_test2.png" alt="drawing" width="600"/><br> 
+<!-- ![Obstacle Avoidance for 2 Sensors Test 2](./images/obstacle_avoidance_2sensors_test2.png) -->
 
 ### [Obstacle Avoidance with 3 Sensors:](../tests/obstacle_avoidance_test_3/)
 
@@ -90,7 +91,8 @@
 #### Results:
 [Video for 3 Sensors Test](./images/3sensors_test.mp4)
 
-![Obstacle Avoidance 3 Sensors Test](./images/3_sensors_obstacle_avoidance_test.png)
+<img src="./images/3_sensors_obstacle_avoidance_test.png" alt="drawing" width="600"/><br> 
+<!-- ![Obstacle Avoidance 3 Sensors Test](./images/3_sensors_obstacle_avoidance_test.png) -->
 
 ### [Obstacle Avoidance with 4 Sensors:](../tests/obstacle_avoidance_test_4/)
 
@@ -114,11 +116,14 @@
 - Working: Reads the UID and dump the information using the library. Used the library source code to extract the UID only, and match it with a constant.
 
 #### Results:
-![RFID RC522 test with ESP23 for a correct match UID](./images/RFID_ESP32_TEST_1.png)
+<img src="./images/RFID_ESP32_TEST_1.png" alt="drawing" width="600"/><br> 
+<!-- ![RFID RC522 test with ESP23 for a correct match UID](./images/RFID_ESP32_TEST_1.png) -->
 
-![RFID RC522 test with ESP32 for an in-correct match of UID](./images/RFID_ESP32_TEST_2.png)
+<img src="./images/RFID_ESP32_TEST_2.png" alt="drawing" width="600"/><br> 
+<!-- ![RFID RC522 test with ESP32 for an in-correct match of UID](./images/RFID_ESP32_TEST_2.png) -->
 
-![RFID_ESP32](./images/RFID_ESP32_1.png)
+<img src="./images/RFID_ESP32_1.png" alt="drawing" width="400"/><br> 
+<!-- ![RFID_ESP32](./images/RFID_ESP32_1.png) -->
 
 ### [Walter MIT App Test 1](../tests/apks/WalterTheWaiter_app_test1.apk)
 
@@ -127,7 +132,8 @@
 - Working: Displayed the app's initial user interface (UI), which had a straightforward green background with straightforward buttons for robot activation and deactivation as well as Bluetooth connectivity. This prototype showed successful Bluetooth device pairing performance, despite its lack of visual flare.
 
 #### Results:
-![Test 1](./images/old_ui_prototype_1_WTW_App.jpg)
+<img src="./images/old_ui_prototype_1_WTW_App.jpg" alt="drawing" width="400"/><br>
+<!-- ![Test 1](./images/old_ui_prototype_1_WTW_App.jpg) -->
 
 ### [Walter MIT App Test 2](../tests/apks/WalterTheWaiter_app_test2.apk)
 
@@ -136,7 +142,8 @@
 - Working: A new user interface design was shown, featuring symbolic buttons for the start and stop functions. But because both symbols were the same, it became confusing and impossible to tell the two functions apart. Not only that, but the symbols selected were inconsistent with the app's intended use, they looked like the ones used for music listening. The general look was still dull, with simple backdrops adding to the lacklustre style. The Bluetooth connection held steady. Bluetooth connectivity remained consistent, though.
 
 #### Results:
-![Test 2](./images/old_ui_prototype_WTW_App.png)
+<img src="./images/old_ui_prototype_WTW_App.png" alt="drawing" width="400"/><br>
+<!-- ![Test 2](./images/old_ui_prototype_WTW_App.png) -->
 
 ### [Walter MIT App Test 3](../tests/apks/WalterTheWaiter_app_test3.apk)
 
@@ -152,8 +159,11 @@
 - Working: Button sizes were modified to fit the screen properly, addressing the dimensional concerns from the previous iteration. The Bluetooth connection held steady. Bluetooth connectivity remained consistent.
 
 #### Results:
-![Test image](./images/screen1_splash_screen_WTW_App.png)
-![Test image 2](./images/screen2_buttons_screen_WTW_App.png)
+<img src="./images/screen1_splash_screen_WTW_App.png" alt="drawing" width="400"/><br>
+<!-- ![Test image](./images/screen1_splash_screen_WTW_App.png) -->
+
+<img src="./images/screen2_buttons_screen_WTW_App.png" alt="drawing" width="400"/><br>
+<!-- ![Test image 2](./images/screen2_buttons_screen_WTW_App.png) -->
 
 ### [ESP32 Bluetooth Setup](../tests/esp32_test_bt/)
 
@@ -164,9 +174,11 @@
 - Working: The ESP32 connects to the Andriod phone using a bluetooth serial monitor. 
 
 #### Results:
-![ESP32 bt setup 1](./images/esp32_bt_setup.png)
+<img src="./images/esp32_bt_setup.png" alt="drawing" width="600"/><br>
+<!-- ![ESP32 bt setup 1](./images/esp32_bt_setup.png) -->
 
-![ESP32 bt setup 2](./images/bt_setup_2.jpeg)
+<img src="./images/bt_setup_2.jpeg" alt="drawing" width="400"/><br>
+<!-- ![ESP32 bt setup 2](./images/bt_setup_2.jpeg) -->
 
 ### [ESP32 and Pico UART Communication](../tests/obstacle_avoidance_and_rfid_2/) 
 
@@ -179,7 +191,7 @@
 - To work until demo week: We aim to communicate the match message to the Pico in order to halt the car when the card is read.
 
 #### Results: 
-
-![Test 1](./images/esp_pico_uart.png)
+<img src="./images/esp_pico_uart.png" alt="drawing" width="600"/><br>
+<!-- ![Test 1](./images/esp_pico_uart.png) -->
 
 
