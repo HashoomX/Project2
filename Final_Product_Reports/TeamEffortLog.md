@@ -10,6 +10,8 @@ by Lee Bo Ki
 
 ### Week 18
 * Standup Meeting 30/1 https://cseejira.essex.ac.uk/browse/D201039-53
+
+#### Done by Rakshitha
 * Writing the code that makes the robot move with the sensors https://cseejira.essex.ac.uk/browse/D201039-54
 * Uploaded and showed supervisors the code
 * https://cseejira.essex.ac.uk/browse/D201039-55
