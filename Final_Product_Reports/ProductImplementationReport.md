@@ -53,5 +53,50 @@ for (byte i = 0; i < mfrc522.uid.size; i++)
 Serial.println();
 ```
 
-## 
-We as a team want to implement this into restaurants and delivery servers as a way for business to cut cost on labour leading to reduce prices for food as well as maintain a quick level of service that can run 24 hours with only the need for charging which should be less time than a human needs for breaks. This can also be used to bring items from one side of the kitchen to the other side for a large kitchen saving time and reducing the needs to block pathways leading to a more productive work environment. The car will also be able to have the box at the back removed this leads to flexibility to the business. They can pick what size they want the box to fit there needs and customise it at any time meaning it can be used for both small and big business. This is also in proportion to the size of the car the box should not be too big to hinder the business. We also want the cars body to be customisable for a business this can be used to display the logo of the business or advertisement of other business. The car will be easy to use so that staff training will only take a couple of hours to get used to how to interact with the car. This will also include how to maintain the robot in case of minor issues that might be present this will range from software updates, how to change the speed of the car, how to change the boxes , how to clean the car in the event it gets dirty and what to do if the  device used to communicate with the car is unable to do so.
+## ESP32 Bluetooth
+
+![ESP32 Devkit](./images/esp32_bluetooth_module.jpeg)
+
+**Code snippet for initial bluetooth test for ESP32 Devkit**
+
+```cpp
+#include <Arduino.h>
+#include <BluetoothSerial.h>
+
+BluetoothSerial SerialBT;
+
+void setup() 
+{
+    // put your setup code here, to run once:
+    Serial.begin(115200);
+    SerialBT.begin("ESP32test"); //Bluetooth device name
+}
+
+void loop() 
+{
+/   / put your main code here, to run repeatedly:
+    if (SerialBT.available()) 
+    {
+    Serial.println(SerialBT.readString());
+    }
+}
+```
+**Code snippet for UART communication**
+
+```cpp
+#include <Arduino.h>
+
+void setup()
+{
+    Serial.begin(9600);
+    Serial1.begin(9600);
+}
+void loop()
+{
+    if(Serial1.available()) 
+    {
+      String str = Serial1.readStringUntil('\n');
+      Serial.println(str);
+    }
+}
+```
