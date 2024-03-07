@@ -8,7 +8,8 @@ The project’s function simplified is to have a car that’s uses ultrasonic se
 ![HCSR04 sensor](./images/HCSR04_sensor.jpeg)
 
 ### Implementation: 
-![Test cases blueprint](./images/Test%20Code.jpeg)
+<img src="./images/Test%20Code.jpeg" alt="drawing" width="200"/><br>
+<!-- ![Test cases blueprint](./images/Test%20Code.jpeg) -->
 
 **Example code snippet:**
 
@@ -33,8 +34,8 @@ if(avgFront < 25 && avgLeft < 25 && avgRight < 25 && avgBack > 25)
 ```
 
 ## RFID RC522 
-
-![RFID RC522](./images/rfid_rc522.webp)
+<img src="./images/rfid_rc522.webp" alt="drawing" width="200"/><br>
+<!-- ![RFID RC522](./images/rfid_rc522.webp) -->
 
 **Code snippet to match the UID**
 
@@ -57,7 +58,8 @@ Serial.println();
 
 ## ESP32 Bluetooth
 
-![ESP32 Devkit](./images/esp32_bluetooth_module.jpeg)
+<img src="./images/esp32_bluetooth_module.jpeg" alt="drawing" width="200"/><br>
+<!-- ![ESP32 Devkit](./images/esp32_bluetooth_module.jpeg) -->
 
 **Code snippet for initial bluetooth test for ESP32 Devkit**
 
@@ -103,8 +105,8 @@ void loop()
 }
 ```
 ## MIT App Inventor
-
-![Walter App](./images/screen1_splash_screen_WTW_App.png)
+<img src="./images/screen1_splash_screen_WTW_App.png" alt="drawing" width="400"/><br>
+<!-- ![Walter App](./images/screen1_splash_screen_WTW_App.png) -->
 
 We used MIT App inventor to implement an app with bluetooth functionality.
 
