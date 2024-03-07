@@ -80,7 +80,7 @@ Raspberry Pi Pico - £4
 The base of robotic car - £100
 
 
-We aim to offer our product at a price with targeting a range of $180 to £230 per unit.
+We aim to offer our product at a price with targeting a range of £180 to £230 per unit.
 
 
 * Promotion
@@ -104,18 +104,17 @@ Realistic Sales in the first 12 months based on market research, we anticipate s
 * Sales
 
 
-At an average price of $200 per unit, this would generate $24000 in revenue in the first year.
+At an average price of £200 per unit, this would generate £24000 in revenue in the first year.
 
 
 * Cost of web-based advertising
 
 
-Google Ads: Estimated cost of $100 per month.
-Social Media Advertising (Facebook, Instagram): Estimated cost of $50 per month.
-Influencer
+Google Ads: Estimated cost of £100 per month.
+Social Media Advertising (Facebook, Instagram): Estimated cost of £50 per month.
 
 
-Overall, we estimate our product can bring us around 22200 during the first 12 months.
+Overall, we estimate our product can bring us around £22200 during the first 12 months.
 
 
 
