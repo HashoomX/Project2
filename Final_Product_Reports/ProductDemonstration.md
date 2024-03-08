@@ -35,22 +35,32 @@ Many UI prototypes were created during the development process to investigate a 
 ## MLX90614 Temperature sensor
 
 The MLX90614 temperature sensor’s capability is to produce Two temperature readings. An object temperature and an ambient temperature. The ambient temperature gauges the temperature on the sensor die, whereas the object temperature is the non-contact value "observed" from the sensor [2]. Its main purpose is to measure the temperature of the food inside the box.
-The following is the code for the temperature sensor on Python:
+The following is the code for the temperature sensor in C++:
 
-```py
-from smbus2 import SMBus
-from mlx90614 import MLX90614
+```C++
+#include <Adafruit_MLX90614.h>
 
+Adafruit_MLX90614 mlx = Adafruit_MLX90614();
 
-bus = SMBus(1)
-sensor = MLX90614(bus, address=0x5A)
-celcius = sensor.get_object_1();
-faren = (celcius * 1.8) + 32
-ambient = sensor.get_ambient()
-print("Body Temperature :", faren)
-limited_ambient = round(ambient, 2)
-print("Ambient Temperature :", limited_ambient, u"\N{DEGREE SIGN}C")
-bus.close()
+void setup() {
+    Serial.begin(9600);
+    while (!Serial);
+
+    if (!mlx.begin()) {
+        Serial.println("Error connecting to MLX sensor. Check wiring.");
+        while (1);
+    };
+}
+
+void loop() {
+    Serial.print("Ambient = "); Serial.print(mlx.readAmbientTempC());
+    Serial.print("*C\tObject = "); Serial.print(mlx.readObjectTempC()); Serial.println("*C");
+    Serial.print("Ambient = "); Serial.print(mlx.readAmbientTempF());
+    Serial.print("*F\tObject = "); Serial.print(mlx.readObjectTempF()); Serial.println("*F");
+
+    Serial.println();
+    delay(500);
+}
 ```
 
 <img src="./images/Temp_sensor_test.png" alt="drawing" width="400"/><br>
